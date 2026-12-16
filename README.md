@@ -15,8 +15,8 @@
 ### 🎯 Milestones
 
 - [x] **Profile Live (`aazan-ahmad`)** — Set up my public GitHub profile and README
-- [ ] **First Java OOP Project Added** — Build a multi-class Java OOP program and push it to GitHub
-- [ ] **Personal Site Live (`aazan-ahmad.github.io`)** — Publish a working portfolio page on GitHub Pages
+- [ ] **First Java OOP Project Added** — Build a multi-class Java program and push it to GitHub
+- [x] **Personal Site Live (`aazan-ahmad.github.io`)** — Publish a working portfolio page on GitHub Pages
 - [ ] **Second Project Added** — Push another complete project (Java OOP or web/design) with its own `README.md`
 - [ ] **First Pinned Project** — Pin a finished project on my profile so visitors see real code right away
 
